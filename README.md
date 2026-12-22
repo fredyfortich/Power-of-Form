@@ -38,7 +38,7 @@ In the repository, go to **Settings > Pages**, choose **Deploy from a branch**, 
 
 ## How the 3D works
 
-The openings of each window are traced from the engraving. A distance field from every edge shapes the carved stone, and the engraved lines are cut in as grooves. The nave is rendered with three.js r160: volumetric sunlight coloured by the glass, translucent glass, ambient occlusion, screen-space bounce light, contact-hardening shadows, planar reflections, bloom, height fog, depth of field in close views, eye adaptation, a colour grade, and temporal anti-aliasing that keeps the picture clean while the camera moves. Shaders are compiled before the first frame, and the resolution drops by itself on slower devices.
+The openings of each window are traced from the engraving. A distance field from every edge shapes the carved stone, and the engraved lines are cut in as grooves. The nave is rendered with three.js r160: volumetric sunlight coloured by the glass, translucent glass, ambient occlusion, planar reflections, bloom, eye adaptation and progressive anti-aliasing.
 
 ## What is Billings' and what is not
 
